@@ -1,0 +1,4 @@
+First Train Details After Sorting By Train Name :  13352
+First Train Details After Sorting By Depart :  12686
+First Train Details After Sorting By Duration :  16160
+First Train Details After Sorting By Arrival :  22648

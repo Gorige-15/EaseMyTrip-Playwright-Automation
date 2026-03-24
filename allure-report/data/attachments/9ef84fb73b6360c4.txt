@@ -1,0 +1,4 @@
+First Train Details After Sorting By Train Name :  20644 -- Mas Vandebharat
+First Train Details After Sorting By Depart :  13352 -- Allp Dhn Express
+First Train Details After Sorting By Duration :  12686 -- Maq Mas Sf Exp
+First Train Details After Sorting By Arrival :  16160 -- Maq Chennai Exp
